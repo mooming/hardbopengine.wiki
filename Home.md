@@ -10,9 +10,9 @@ Target Platforms
 * Windows
 
 Executables
-* Unit Test Application [done]
-* Editor Application [not yet]
-* Game Application [not yet]
+* Test - Unit test application [done]
+* Editor - Editor application [not yet]
+* GameClient - Game application [not yet]
 
 Modules
 * System - Basic classes
