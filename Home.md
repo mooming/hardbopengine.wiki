@@ -9,6 +9,12 @@ Target Platforms
 * Unix/Linux including OSX
 * Windows
 
+Build Tool
+* Use CMake to build projects
+* CMake files are produced by MakeBuilder (https://github.com/mooming/make_builder)
+ which generates CMakeLists.txt based on its directory structure
+* Thus, each project should have its own directory and every files in the project should be placed in it.
+
 Executables
 * Test - Unit test application [done]
 * Editor - Editor application [not yet]
